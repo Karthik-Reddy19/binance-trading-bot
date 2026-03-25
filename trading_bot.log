@@ -1,0 +1,6 @@
+2026-03-25 15:34:01,250 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-03-25 15:34:03,693 - INFO - Order response: {}
+2026-03-25 15:36:29,780 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-03-25 15:36:31,952 - INFO - Order response: {}
+2026-03-25 15:37:27,516 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.001, 60000.0
+2026-03-25 15:37:29,384 - INFO - Order response: {}
